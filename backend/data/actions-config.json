@@ -1,0 +1,1345 @@
+{
+  "overrides": [
+    {
+      "roomId": "standard",
+      "date": "2025-12-25",
+      "newPrice": 200,
+      "timestamp": "2025-12-18T01:30:48.988Z"
+    },
+    {
+      "roomId": "standard",
+      "date": "2025-12-18",
+      "newPrice": 179,
+      "timestamp": "2025-12-18T04:52:47.252Z"
+    },
+    {
+      "roomId": "standard",
+      "date": "2025-12-18",
+      "newPrice": 150,
+      "timestamp": "2025-12-18T18:53:31.594Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-18",
+      "newPrice": 259,
+      "timestamp": "2025-12-18T18:56:38.246Z"
+    },
+    {
+      "roomId": "executivesuite",
+      "date": "2025-12-18",
+      "newPrice": 409,
+      "timestamp": "2025-12-18T18:56:38.247Z"
+    },
+    {
+      "roomId": "premiumsuite",
+      "date": "2025-12-18",
+      "newPrice": 579,
+      "timestamp": "2025-12-18T18:56:38.247Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-18",
+      "newPrice": 979,
+      "timestamp": "2025-12-18T18:56:38.248Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-18",
+      "newPrice": 132,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766091803893",
+      "reason": "1-day 20% discount",
+      "timestamp": "2025-12-18T21:03:23.896Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-19",
+      "newPrice": 132,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766091803893",
+      "reason": "1-day 20% discount",
+      "timestamp": "2025-12-18T21:03:23.897Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-18",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.597Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-19",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.598Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-20",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.599Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-21",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.600Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-22",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.602Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-23",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.603Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-24",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.604Z"
+    },
+    {
+      "roomId": "deluxeroom",
+      "date": "2025-12-25",
+      "newPrice": 219,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T21:34:41.605Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-18",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.060Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-19",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.064Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-20",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.065Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-21",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.066Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-22",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.067Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-23",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.067Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-24",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.069Z"
+    },
+    {
+      "roomId": "presidentialsuite",
+      "date": "2025-12-25",
+      "newPrice": 799,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "timestamp": "2025-12-18T22:21:25.070Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-19",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.540Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-20",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.542Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-21",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.543Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-22",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.544Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-23",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.545Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-24",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.545Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-25",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.546Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-26",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.546Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-27",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.547Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-28",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.547Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-29",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.548Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-30",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.548Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2025-12-31",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.548Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-01",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.549Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-02",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.549Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-03",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.549Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-04",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.550Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-05",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.550Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-06",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.550Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-07",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.551Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-08",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.551Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-09",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.551Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-10",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.552Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-11",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.552Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-12",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.552Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-13",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.553Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-14",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.553Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-15",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.553Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-16",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.554Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-17",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.554Z"
+    },
+    {
+      "roomId": "standardroom",
+      "date": "2026-01-18",
+      "newPrice": 165,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "timestamp": "2025-12-19T00:35:17.554Z"
+    },
+    {
+      "roomId": "bernard",
+      "mappedRoomType": "Bernard",
+      "date": "2025-12-20",
+      "newPrice": 200,
+      "timestamp": "2025-12-19T04:53:19.828Z"
+    },
+    {
+      "roomId": "larua",
+      "mappedRoomType": "LaRua",
+      "date": "2025-12-18",
+      "newPrice": 185,
+      "timestamp": "2025-12-19T04:59:21.918Z"
+    },
+    {
+      "roomId": "santiago",
+      "mappedRoomType": "Santiago",
+      "date": "2025-12-19",
+      "newPrice": 199,
+      "timestamp": "2025-12-19T05:00:28.415Z"
+    },
+    {
+      "roomId": "larua",
+      "mappedRoomType": "LaRua",
+      "date": "2025-12-19",
+      "newPrice": 220,
+      "timestamp": "2025-12-19T05:27:13.312Z"
+    },
+    {
+      "roomId": "larua",
+      "mappedRoomType": "LaRua",
+      "date": "2025-12-19",
+      "newPrice": 200,
+      "timestamp": "2025-12-19T05:33:28.401Z"
+    },
+    {
+      "roomId": "pilar",
+      "mappedRoomType": "Pilar",
+      "date": "2025-12-19",
+      "newPrice": 50,
+      "timestamp": "2025-12-19T14:26:24.850Z"
+    },
+    {
+      "roomId": "pilar",
+      "mappedRoomType": "Pilar",
+      "date": "2025-12-19",
+      "newPrice": 50,
+      "timestamp": "2025-12-19T14:47:08.233Z"
+    },
+    {
+      "roomId": "pilar",
+      "mappedRoomType": "Pilar",
+      "date": "2025-12-20",
+      "newPrice": 50,
+      "timestamp": "2025-12-19T16:26:21.041Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-19",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.126Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-20",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.128Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-21",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.130Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-22",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.132Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-23",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.132Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-24",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.137Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-25",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.138Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-26",
+      "newPrice": 223,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "timestamp": "2025-12-19T16:30:19.139Z"
+    },
+    {
+      "roomId": "bernard",
+      "mappedRoomType": "Bernard",
+      "date": "2025-12-19",
+      "newPrice": 171,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766163320292",
+      "reason": "6-hour",
+      "timestamp": "2025-12-19T16:55:20.298Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-19",
+      "newPrice": 245,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766167129578",
+      "reason": "2-hour 10% increase",
+      "timestamp": "2025-12-19T17:58:49.583Z"
+    },
+    {
+      "roomId": "mariana",
+      "mappedRoomType": "Mariana",
+      "date": "2025-12-19",
+      "newPrice": 245,
+      "isTemporary": true,
+      "tempOfferId": "temp_1766167391882",
+      "reason": "2-hour 10% increase",
+      "timestamp": "2025-12-19T18:03:11.884Z"
+    }
+  ],
+  "clamps": [
+    {
+      "roomType": "Deluxe Room",
+      "clampType": "floor",
+      "newValue": 150,
+      "startDate": "2025-12-20",
+      "endDate": "2025-12-31",
+      "timestamp": "2025-12-18T01:30:56.999Z"
+    },
+    {
+      "roomType": "Deluxe Room",
+      "clampType": "floor",
+      "newValue": 208,
+      "startDate": "2025-12-18",
+      "endDate": "2026-01-01",
+      "timestamp": "2025-12-18T06:18:58.924Z"
+    },
+    {
+      "roomType": "Deluxe Room",
+      "clampType": "floor",
+      "newValue": 208,
+      "startDate": "2025-12-18",
+      "endDate": "2026-01-01",
+      "timestamp": "2025-12-18T06:26:10.165Z"
+    },
+    {
+      "roomType": "Pilar",
+      "clampType": "floor",
+      "newValue": 200,
+      "startDate": "2025-12-19",
+      "endDate": "2025-12-25",
+      "timestamp": "2025-12-19T05:01:05.723Z"
+    }
+  ],
+  "weights": [
+    {
+      "competitorName": "The Plaza Hotel",
+      "oldWeight": 0.5,
+      "newWeight": 0.7,
+      "timestamp": "2025-12-18T01:33:00.197Z"
+    }
+  ],
+  "differentials": [
+    {
+      "competitorName": "Manhattan Grand Hotel",
+      "newDifferential": -20,
+      "strategy": "undercut",
+      "timestamp": "2025-12-18T01:33:00.216Z"
+    },
+    {
+      "competitorName": "The Plaza Hotel",
+      "newDifferential": -20,
+      "strategy": "undercut",
+      "timestamp": "2025-12-18T19:06:02.726Z"
+    }
+  ],
+  "temporaryOffers": [
+    {
+      "tempOfferId": "temp_1766090990563",
+      "reason": "1-hour 25% increase flash sale",
+      "startDate": "2025-12-18T20:49:50.000Z",
+      "endDate": "2025-12-18T21:49:50.000Z",
+      "roomPricing": [
+        {
+          "roomType": "Deluxe Room",
+          "currentPrice": 219,
+          "newPrice": 274
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "appliedAt": "2025-12-18T20:49:50.567Z",
+      "timestamp": "2025-12-18T20:49:50.572Z"
+    },
+    {
+      "tempOfferId": "temp_1766091580768",
+      "reason": "1-hour 25% increase flash sale",
+      "startDate": "2025-12-18T20:59:40.000Z",
+      "endDate": "2025-12-18T21:59:40.000Z",
+      "roomPricing": [
+        {
+          "roomType": "Deluxe Room",
+          "currentPrice": 219,
+          "newPrice": 274
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "appliedAt": "2025-12-18T20:59:40.769Z",
+      "timestamp": "2025-12-18T20:59:40.769Z"
+    },
+    {
+      "tempOfferId": "temp_1766091586729",
+      "reason": "1-hour 25% increase flash sale",
+      "startDate": "2025-12-18T20:59:46.000Z",
+      "endDate": "2025-12-18T21:59:46.000Z",
+      "roomPricing": [
+        {
+          "roomType": "Deluxe Room",
+          "currentPrice": 219,
+          "newPrice": 274
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "appliedAt": "2025-12-18T20:59:46.730Z",
+      "timestamp": "2025-12-18T20:59:46.730Z"
+    },
+    {
+      "tempOfferId": "temp_1766091803893",
+      "reason": "1-day 20% discount",
+      "startDate": "2025-12-18T21:03:05.530Z",
+      "endDate": "2025-12-19T21:03:05.530Z",
+      "roomPricing": [
+        {
+          "roomType": "Standard Room",
+          "currentPrice": 165,
+          "newPrice": 132
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "standardroom",
+          "roomType": "Standard Room",
+          "originalPrice": 165
+        }
+      ],
+      "appliedAt": "2025-12-18T21:03:23.898Z",
+      "timestamp": "2025-12-18T21:03:23.898Z"
+    },
+    {
+      "tempOfferId": "temp_1766091879864",
+      "reason": "2-hour",
+      "startDate": "2025-12-18T21:04:24.834Z",
+      "endDate": "2025-12-18T23:04:24.834Z",
+      "roomPricing": [
+        {
+          "roomType": "Standard Room",
+          "currentPrice": 165,
+          "newPrice": 165
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "standardroom",
+          "roomType": "Standard Room",
+          "originalPrice": 165
+        }
+      ],
+      "appliedAt": "2025-12-18T21:04:39.866Z",
+      "timestamp": "2025-12-18T21:04:39.866Z"
+    },
+    {
+      "tempOfferId": "temp_1766093398539",
+      "reason": "2-hour 15% increase",
+      "startDate": "2025-12-18T21:29:48.652Z",
+      "endDate": "2025-12-18T23:29:48.652Z",
+      "roomPricing": [
+        {
+          "roomType": "Premium Suite",
+          "currentPrice": 516,
+          "newPrice": 593
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "premiumsuite",
+          "roomType": "Premium Suite",
+          "originalPrice": 516
+        }
+      ],
+      "appliedAt": "2025-12-18T21:29:58.542Z",
+      "timestamp": "2025-12-18T21:29:58.542Z"
+    },
+    {
+      "tempOfferId": "temp_1766093487724",
+      "reason": "2-hour 15% increase",
+      "startDate": "2025-12-18T21:29:48.652Z",
+      "endDate": "2025-12-18T23:29:48.652Z",
+      "roomPricing": [
+        {
+          "roomType": "Premium Suite",
+          "currentPrice": 516,
+          "newPrice": 593
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "premiumsuite",
+          "roomType": "Premium Suite",
+          "originalPrice": 516
+        }
+      ],
+      "appliedAt": "2025-12-18T21:31:27.734Z",
+      "timestamp": "2025-12-18T21:31:27.734Z"
+    },
+    {
+      "tempOfferId": "temp_1766093500739",
+      "reason": "2-hour 15% increase",
+      "startDate": "2025-12-18T21:29:48.652Z",
+      "endDate": "2025-12-18T23:29:48.652Z",
+      "roomPricing": [
+        {
+          "roomType": "Premium Suite",
+          "currentPrice": 516,
+          "newPrice": 593
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "premiumsuite",
+          "roomType": "Premium Suite",
+          "originalPrice": 516
+        }
+      ],
+      "appliedAt": "2025-12-18T21:31:40.742Z",
+      "timestamp": "2025-12-18T21:31:40.743Z"
+    },
+    {
+      "tempOfferId": "temp_1766093681595",
+      "reason": "1-week",
+      "startDate": "2025-12-18T21:34:23.969Z",
+      "endDate": "2025-12-25T21:34:23.969Z",
+      "roomPricing": [
+        {
+          "roomType": "Deluxe Room",
+          "currentPrice": 219,
+          "newPrice": 219
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "appliedAt": "2025-12-18T21:34:41.605Z",
+      "timestamp": "2025-12-18T21:34:41.605Z"
+    },
+    {
+      "tempOfferId": "temp_1766093778650",
+      "reason": "1-hour promotion",
+      "startDate": "2025-12-18T21:36:02.869Z",
+      "endDate": "2025-12-18T22:36:02.869Z",
+      "roomPricing": [
+        {
+          "roomType": "Deluxe Room",
+          "currentPrice": 219,
+          "newPrice": 219
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "appliedAt": "2025-12-18T21:36:18.651Z",
+      "timestamp": "2025-12-18T21:36:18.652Z"
+    },
+    {
+      "tempOfferId": "temp_1766096485057",
+      "reason": "1-week",
+      "startDate": "2025-12-18T22:17:18.796Z",
+      "endDate": "2025-12-25T22:17:18.796Z",
+      "roomPricing": [
+        {
+          "roomType": "Presidential Suite",
+          "currentPrice": 799,
+          "newPrice": 799
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "presidentialsuite",
+          "roomType": "Presidential Suite",
+          "originalPrice": 799
+        }
+      ],
+      "appliedAt": "2025-12-18T22:21:25.071Z",
+      "timestamp": "2025-12-18T22:21:25.071Z"
+    },
+    {
+      "tempOfferId": "temp_1766104517539",
+      "reason": "AI-suggested promotion",
+      "startDate": "2025-12-19T00:34:59.330Z",
+      "endDate": "2026-01-18T00:34:59.330Z",
+      "roomPricing": [
+        {
+          "roomType": "Standard Room",
+          "currentPrice": 165,
+          "newPrice": 165,
+          "reason": "Promotional offer suggested by AI"
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "standardroom",
+          "roomType": "Standard Room",
+          "originalPrice": 165
+        }
+      ],
+      "appliedAt": "2025-12-19T00:35:17.555Z",
+      "timestamp": "2025-12-19T00:35:17.555Z"
+    },
+    {
+      "tempOfferId": "temp_1766160959259",
+      "reason": "1-hour promotion",
+      "startDate": "2025-12-19T16:13:47.045Z",
+      "endDate": "2025-12-19T17:13:47.045Z",
+      "roomPricing": [
+        {
+          "roomType": "Mariana",
+          "currentPrice": 223,
+          "newPrice": 223
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "appliedAt": "2025-12-19T16:15:59.266Z",
+      "timestamp": "2025-12-19T16:15:59.267Z"
+    },
+    {
+      "tempOfferId": "temp_1766161819125",
+      "reason": "1-week",
+      "startDate": "2025-12-19T16:29:39.163Z",
+      "endDate": "2025-12-26T16:29:39.163Z",
+      "roomPricing": [
+        {
+          "roomType": "Mariana",
+          "currentPrice": 223,
+          "newPrice": 223
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "appliedAt": "2025-12-19T16:30:19.139Z",
+      "timestamp": "2025-12-19T16:30:19.140Z"
+    },
+    {
+      "tempOfferId": "temp_1766163320292",
+      "reason": "6-hour",
+      "startDate": "2025-12-19T16:55:03.987Z",
+      "endDate": "2025-12-19T22:55:03.987Z",
+      "roomPricing": [
+        {
+          "roomType": "Bernard",
+          "currentPrice": 171,
+          "newPrice": 171
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "bernard",
+          "roomType": "Bernard",
+          "mappedRoomType": "Bernard",
+          "originalPrice": 171
+        }
+      ],
+      "appliedAt": "2025-12-19T16:55:20.306Z",
+      "timestamp": "2025-12-19T16:55:20.307Z"
+    },
+    {
+      "tempOfferId": "temp_1766167129578",
+      "reason": "2-hour 10% increase",
+      "startDate": "2025-12-19T17:58:23.970Z",
+      "endDate": "2025-12-19T19:58:23.970Z",
+      "roomPricing": [
+        {
+          "roomType": "Mariana",
+          "currentPrice": 223,
+          "newPrice": 245
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "appliedAt": "2025-12-19T17:58:49.585Z",
+      "timestamp": "2025-12-19T17:58:49.585Z"
+    },
+    {
+      "tempOfferId": "temp_1766167391882",
+      "reason": "2-hour 10% increase",
+      "startDate": "2025-12-19T17:58:23.970Z",
+      "endDate": "2025-12-19T19:58:23.970Z",
+      "roomPricing": [
+        {
+          "roomType": "Mariana",
+          "currentPrice": 223,
+          "newPrice": 245
+        }
+      ],
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "appliedAt": "2025-12-19T18:03:11.886Z",
+      "timestamp": "2025-12-19T18:03:11.887Z"
+    }
+  ],
+  "scheduledReverts": [
+    {
+      "tempOfferId": "temp_1766090990563",
+      "revertDate": "2025-12-18T21:49:50.000Z",
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T20:49:50.575Z",
+      "completedAt": "2025-12-18T21:49:50.022Z"
+    },
+    {
+      "tempOfferId": "temp_1766091580768",
+      "revertDate": "2025-12-18T21:59:40.000Z",
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T20:59:40.770Z",
+      "completedAt": "2025-12-18T22:01:56.853Z"
+    },
+    {
+      "tempOfferId": "temp_1766091586729",
+      "revertDate": "2025-12-18T21:59:46.000Z",
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T20:59:46.731Z",
+      "completedAt": "2025-12-18T22:01:56.853Z"
+    },
+    {
+      "tempOfferId": "temp_1766091803893",
+      "revertDate": "2025-12-19T21:03:05.530Z",
+      "originalPrices": [
+        {
+          "roomId": "standardroom",
+          "roomType": "Standard Room",
+          "originalPrice": 165
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:03:23.900Z"
+    },
+    {
+      "tempOfferId": "temp_1766091879864",
+      "revertDate": "2025-12-18T23:04:24.834Z",
+      "originalPrices": [
+        {
+          "roomId": "standardroom",
+          "roomType": "Standard Room",
+          "originalPrice": 165
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:04:39.868Z",
+      "completedAt": "2025-12-18T23:46:14.915Z"
+    },
+    {
+      "tempOfferId": "temp_1766093398539",
+      "revertDate": "2025-12-18T23:29:48.652Z",
+      "originalPrices": [
+        {
+          "roomId": "premiumsuite",
+          "roomType": "Premium Suite",
+          "originalPrice": 516
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:29:58.543Z",
+      "completedAt": "2025-12-18T23:46:14.916Z"
+    },
+    {
+      "tempOfferId": "temp_1766093487724",
+      "revertDate": "2025-12-18T23:29:48.652Z",
+      "originalPrices": [
+        {
+          "roomId": "premiumsuite",
+          "roomType": "Premium Suite",
+          "originalPrice": 516
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:31:27.735Z",
+      "completedAt": "2025-12-18T23:46:14.918Z"
+    },
+    {
+      "tempOfferId": "temp_1766093500739",
+      "revertDate": "2025-12-18T23:29:48.652Z",
+      "originalPrices": [
+        {
+          "roomId": "premiumsuite",
+          "roomType": "Premium Suite",
+          "originalPrice": 516
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:31:40.744Z",
+      "completedAt": "2025-12-18T23:46:14.919Z"
+    },
+    {
+      "tempOfferId": "temp_1766093681595",
+      "revertDate": "2025-12-25T21:34:23.969Z",
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:34:41.606Z"
+    },
+    {
+      "tempOfferId": "temp_1766093778650",
+      "revertDate": "2025-12-18T22:36:02.869Z",
+      "originalPrices": [
+        {
+          "roomId": "deluxeroom",
+          "roomType": "Deluxe Room",
+          "originalPrice": 219
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T21:36:18.653Z",
+      "completedAt": "2025-12-18T22:46:14.897Z"
+    },
+    {
+      "tempOfferId": "temp_1766096485057",
+      "revertDate": "2025-12-25T22:17:18.796Z",
+      "originalPrices": [
+        {
+          "roomId": "presidentialsuite",
+          "roomType": "Presidential Suite",
+          "originalPrice": 799
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-18T22:21:25.073Z"
+    },
+    {
+      "tempOfferId": "temp_1766104517539",
+      "revertDate": "2026-01-18T00:34:59.330Z",
+      "originalPrices": [
+        {
+          "roomId": "standardroom",
+          "roomType": "Standard Room",
+          "originalPrice": 165
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-19T00:35:17.555Z"
+    },
+    {
+      "tempOfferId": "temp_1766160959259",
+      "revertDate": "2025-12-19T17:13:47.045Z",
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "status": "completed",
+      "isTimeBased": true,
+      "timestamp": "2025-12-19T16:15:59.269Z",
+      "completedAt": "2025-12-19T17:45:29.655Z"
+    },
+    {
+      "tempOfferId": "temp_1766161819125",
+      "revertDate": "2025-12-26T16:29:39.163Z",
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-19T16:30:19.140Z"
+    },
+    {
+      "tempOfferId": "temp_1766163320292",
+      "revertDate": "2025-12-19T22:55:03.987Z",
+      "originalPrices": [
+        {
+          "roomId": "bernard",
+          "roomType": "Bernard",
+          "mappedRoomType": "Bernard",
+          "originalPrice": 171
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-19T16:55:20.308Z"
+    },
+    {
+      "tempOfferId": "temp_1766167129578",
+      "revertDate": "2025-12-19T19:58:23.970Z",
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-19T17:58:49.586Z"
+    },
+    {
+      "tempOfferId": "temp_1766167391882",
+      "revertDate": "2025-12-19T19:58:23.970Z",
+      "originalPrices": [
+        {
+          "roomId": "mariana",
+          "roomType": "Mariana",
+          "mappedRoomType": "Mariana",
+          "originalPrice": 223
+        }
+      ],
+      "status": "scheduled",
+      "isTimeBased": true,
+      "timestamp": "2025-12-19T18:03:11.889Z"
+    }
+  ]
+}
